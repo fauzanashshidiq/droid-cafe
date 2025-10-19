@@ -16,7 +16,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-
     <TextView
         android:id="@+id/name_label"
         android:layout_width="wrap_content"
@@ -25,7 +24,6 @@
         android:text="@string/name_label_text"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/order_textview" />
-
 
     <EditText
         android:id="@+id/name_text"
@@ -37,7 +35,6 @@
         app:layout_constraintBaseline_toBaselineOf="@+id/name_label"
         app:layout_constraintStart_toEndOf="@+id/name_label" />
 
-
     <TextView
         android:id="@+id/address_label"
         android:layout_width="wrap_content"
@@ -46,7 +43,6 @@
         android:text="@string/address_label_text"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/name_label" />
-
 
     <EditText
         android:id="@+id/address_text"
@@ -58,7 +54,6 @@
         app:layout_constraintBaseline_toBaselineOf="@+id/address_label"
         app:layout_constraintStart_toEndOf="@+id/address_label" />
 
-
     <TextView
         android:id="@+id/phone_label"
         android:layout_width="wrap_content"
@@ -67,7 +62,6 @@
         android:text="@string/phone_label_string"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/address_text" />
-
 
     <EditText
         android:id="@+id/phone_text"
@@ -90,14 +84,12 @@
         app:layout_constraintTop_toBottomOf="@+id/phone_text"
         tools:ignore="UnknownId" />
 
-
     <RadioGroup
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="vertical"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/delivery_label">
-
 
         <RadioButton
             android:id="@+id/sameday"
@@ -106,7 +98,6 @@
             android:onClick="onRadioButtonClicked"
             android:text="@string/same_day_messenger_service" />
 
-
         <RadioButton
             android:id="@+id/nextday"
             android:layout_width="wrap_content"
@@ -114,7 +105,6 @@
             android:checked="true"
             android:onClick="onRadioButtonClicked"
             android:text="@string/next_day_ground_delivery" />
-
 
         <RadioButton
             android:id="@+id/pickup"
